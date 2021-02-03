@@ -7,7 +7,7 @@ In Fiji or Image2:
 - Click on `Close`.
 - Click on `Apply Changes`. 
 Then  The plugin will then be installed automatically together with its java dependencies
-**WARNING!:** If you are using Windows, the previous steps will only let you using Tensorflow models. For PyTorch models, you still need to follow one more step: Visual studio installation.
+**WARNING!:** If you are using Windows, the previous steps will only let you using Tensorflow models. For PyTorch models, you still need to follow one more step: [Visual studio installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#pytorch-dependencies-for-windows-os).
 
 ## Manual installation (mandatory when using ImageJ1)
 
@@ -38,7 +38,13 @@ The `.jar` executables included in the Dependencies folder and needed to run the
 
 Note that for ImageJ1 we do not need the `ImageJ-Tensorflow-1.6.0 jar` as it corresponds to the TensorFlow version manager that allows changing Tensorflow versions from ImageJ2/Fiji. This feature is available for the ImageJ2/Fiji distributions, but not for the ImageJ1.
 
-## TensorFlow dependencies
+## PyTorch dependencies for Windows OS
+Pytorch is available for MacOs and Linux/Unix Operating Systems after the common installation. However, to use PyTorch models in Windows OS it is necessary to install Visual Studio 2019 redistributable:
+- Go to [https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)
+- Download Visual Studio 2019 redistributables and install them:
+  - Go to [https://visualstudio.microsoft.com/es/downloads/](https://visualstudio.microsoft.com/es/downloads/) and install Visual Studio 2019
+
+## Update TensorFlow version manually (mandatory for ImageJ1)
 
 In order to switch between Tensorflow versions in ImageJ, the `libtensorflow-1.15.0.jar` and `libtensorflow_jni-1.15.0.jar` (or `libtensorflow_jni_gpu-1.15.0.jar`) dependencies need to be replaced by the executable .jar file corresponding to the desired version.
 All the available versions can be found at 
@@ -46,9 +52,3 @@ All the available versions can be found at
 - [https://mvnrepository.com/artifact/org.tensorflow/libtensorflow_jni](https://mvnrepository.com/artifact/org.tensorflow/libtensorflow_jni) - Or [https://mvnrepository.com/artifact/org.tensorflow/libtensorflow_jni_gpu](https://mvnrepository.com/artifact/org.tensorflow/libtensorflow_jni_gpu) for GPU support.
 
 **Note that for the moment DeepImageJ only supports Tensorflow until version `1.15.0`.**
-
-## PyTorch dependencies for Windows OS
-Pytorch is available for MacOs and Linux/Unix Operating Systems after the common installation. However, to use PyTorch models in Windows OS it is necessary to install Visual Studio 2019 redistributable:
-- Go to [https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)
-- Download Visual Studio 2019 redistributables and install them:
-  - Go to [https://visualstudio.microsoft.com/es/downloads/](https://visualstudio.microsoft.com/es/downloads/) and install Visual Studio 2019
