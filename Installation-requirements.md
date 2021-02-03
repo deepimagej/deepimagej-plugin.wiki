@@ -1,4 +1,4 @@
-## Automatic installation through DeepImageJ update site (optional for ImageJ2 and Fiji distributions)
+## Automatic installation with Fiji update sites (optional for ImageJ2 and Fiji distributions)
 
 In Fiji or Image2:
 - In Fiji/ImageJ, click on `Help > Update...`.
