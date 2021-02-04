@@ -15,7 +15,23 @@ In the following lines, we detail the steps to build a DeepImageJ bundled model 
 - **Inputs**
   - Input_image: the image tensor that is processed. For the moment DeepImageJ only supports 2D images for these kind of networks.
   - Input_image_meta: vector tensor where each of the entries corresponds to a label for each of the classes. Labels go from `0` to `n – 1`, where `n` is the number of the different classes used in the classification.
-  - Input_anchors: matrix containing the proposed vertices for the regions (bounding boxes) where features are going to be searched. The vertices are proposed at each of the pooling layers.
+  - Input_anchors: matrix containing the proposed vertices for the regions (bounding boxes) where features are searched. The vertices are proposed at each of the pooling layers.
+
+- **Outputs needed for inference**
+  - Mrcnn_detection: matrix tensor containing the location of the object detected and the probability/score of its classification. The matrix has 6 columns and `n` rows, where `n` is the maximum number of objects that can be detected by the model. If the model only detects `m` objects in an image, `n-m` rows are going to be  0`s. Each row contains information for one object detected. The first four rows are the vertices of the bounding boxes of the objects detected. The coordinates are normalized and given in pixel units. The 5th row indicates the label of the object detected, i.e. the class. The last row corresponds to the probability of the object belonging to the class in which it was classified.
+  - Mrcnn_mask: image output of the model. It is a stack of images of a fixed size. In the case of [matterport](https://github.com/matterport/Mask_RCNN) it is 28x28 with as many channels as classes, and as many slices as objects can be detected. Thus for a model that detects 81 classes and up to 100 objects per image, the stack will have 100 slices of 28x28 images of 81 channels. This mask is used to reconstruct the mask of the original input image using the information provided by the `mrcnn_detection` output. Each row of `mrcnn_detection` contains information for the corresponding slice. And the label number indicates the channel that contains the correct segmentation of that object. 
+    - For example, for row 5, which has classified an object as class number 1, the pixels at `slice = 5`, `channel = 1` will be the scaled mask for an object in the image. This mask can be de-escaled from 28x28 pixels into its real size using the bounding box coordinates provided in the first four columns of the row.
+
+- **Outputs needed only for training (not in DeepImageJ)**
+  - Rpn_class: matrix used during training. It is optimized during training but it is not necessary during inference.
+  - ROI: matrix used during training. It is optimized during training but it is not necessary during inference.
+  - Mrcnn_box: matrix used during training. It is optimized during training but it is not necessary during inference.
+  - Rpn_box: matrix used during training. It is optimized during training but it is not necessary during inference.
+
+This is how the correct specification of inputs and outputs for the Mask R-CNN Keras model would look like:
+
+
+
 
 
 
