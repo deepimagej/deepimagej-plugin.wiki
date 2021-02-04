@@ -1,8 +1,14 @@
 **Main:**
 + [Home](https://github.com/deepimagej/deepimagej-plugin/wiki)
 + [Frontpage](https://deepimagej.github.io/deepimagej/index.html)
++ [Technical requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-DeepImageJ)
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
 + [Model repository](https://deepimagej.github.io/deepimagej/models.html)
 + [Tutorials](https://deepimagej.github.io/deepimagej/tutorials.html)
 + [How to contribute and code of conduct](https://deepimagej.github.io/deepimagej/contribute.html)
+
+**Technical details about DeepImageJ and information for ImageJ developers:**
++ [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
++ [PyTorch models](https://github.com/deepimagej/deepimagej-plugin/wiki/PyTorch-models)
++ [TensorFlow models]()
 
