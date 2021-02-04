@@ -19,7 +19,7 @@ The DeepImageJ project is an open-source software (OSS) under the BSD 2-Clause L
 
 ### Find all the information about the DeepImageJ project at [https://deepimagej.github.io/deepimagej](https://deepimagej.github.io/deepimagej)
 
-## Technical details about DeepImageJ and information for ImageJ developers
+## Technical requirements for DeepImageJ
 <img src="https://fiji.sc/site/logo.png" align="right" width="75"/>
 <img src="https://imagej.net/_images/a/a8/Imagej1-icon.png" align="right" width="75"/>
 <img src="https://imagej.net/skins/imagej-128.png" align="right" width="75"/>
