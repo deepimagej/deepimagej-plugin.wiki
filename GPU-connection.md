@@ -108,7 +108,7 @@ We provide some guidelines to install a specific version of CUDA in your Unix/Li
     ```
     sudo apt-key add /var/cuda-repo-9.0-local/7fa2af80.pub
     ```
-<img src="https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/cuda-toolkit2.png" align="center" width="600"/>
+<img src="https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/cuda-toolkit2.png" align="center" width="750"/>
 <img src="https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/test-dij.png" align="center" width="600"/>
 
 - Installation with the `runfile` is similar to the one on Windows. Just accept all the recommended settings.
