@@ -61,6 +61,9 @@ We provide some guidelines to install a specific version of CUDA in your Windows
 
 - (Optional) If you can, delete all previous installations of CUDA. Even though CUDA allows having multiple versions of CUDA at the same time, it is advisable to have only one version of CUDA installed to avoid conflicts. As mentioned previously, it is possible and easy to have several CUDA versions installed in the same machine.
 - Go to the Cuda Toolkit Archive (https://developer.nvidia.com/cuda-toolkit-archive ) and select the required CUDA distribution, e.g., CUDA 10.0
+
+<img src="https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/cuda-toolkit.png" align="center" width="600"/>
+
 - Select the options that fit your machine. We selected the installer shown in the figure below. You can also choose between a network installer or a local installer. 
 - Download and execute the installer. Follow the instructions and install all the recommended settings.
 - Once the installation is finished, check the environment variables. There should be a new environment variable named ‘CUDA_PATH’ that points to the folder where CUDA was installed, usually `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0`. In the environment variable `path` there should have been added two new directories, one pointing towards `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\bin` and the other one towards `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\libnvvp`.
@@ -105,6 +108,9 @@ We provide some guidelines to install a specific version of CUDA in your Unix/Li
     ```
     sudo apt-key add /var/cuda-repo-9.0-local/7fa2af80.pub
     ```
+<img src="https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/cuda-toolkit2.png" align="center" width="600"/>
+<img src="https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/test-dij.png" align="center" width="600"/>
+
 - Installation with the `runfile` is similar to the one on Windows. Just accept all the recommended settings.
 
 Once the installation is finished, the `CUDA-X.y/bin` directory must be added to the `PATH`, where `X.y` is the corresponding CUDA version. 
