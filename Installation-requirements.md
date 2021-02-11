@@ -44,6 +44,8 @@ Pytorch is available for MacOs and Linux/Unix Operating Systems after the common
 - Download Visual Studio 2019 redistributables and install them:
   - Go to [https://visualstudio.microsoft.com/es/downloads/](https://visualstudio.microsoft.com/es/downloads/) and install Visual Studio 2019
 
+     ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/visual-studio.png)
+
 ## Update TensorFlow version manually (mandatory for ImageJ1)
 
 In order to switch between Tensorflow versions in ImageJ, the `libtensorflow-1.15.0.jar` and `libtensorflow_jni-1.15.0.jar` (or `libtensorflow_jni_gpu-1.15.0.jar`) dependencies need to be replaced by the executable .jar file corresponding to the desired version.
