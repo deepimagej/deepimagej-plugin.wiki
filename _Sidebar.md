@@ -12,5 +12,6 @@
 **Technical details about DeepImageJ and information for ImageJ developers:**
 + [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
 + [PyTorch models](https://github.com/deepimagej/deepimagej-plugin/wiki/PyTorch-models)
-+ [TensorFlow models]()
++ TensorFlow models
++ [Java pre/post-processing scripts](https://github.com/deepimagej/deepimagej-plugin/wiki/js_processing)
 
