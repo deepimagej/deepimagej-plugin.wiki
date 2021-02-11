@@ -34,6 +34,9 @@ In ImageJ1, the installation of Tensorflow-GPU versions has to be done manually:
 
 In ImageJ2 or Fiji, the version update can be done automatically with the TensorFlow version manager. In ImageJ2/Fiji installation:
 - Go to `Edit>Options>Tensorflow` and select the required Tensorflow-GPU version.
+
+   ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/tf-manager.png)
+
 - Restart ImageJ/Fiji and the installation of the selected GPU version will be finished.
 
 Further information can be found at:
