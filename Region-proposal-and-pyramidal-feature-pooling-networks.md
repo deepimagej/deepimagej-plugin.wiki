@@ -11,6 +11,9 @@ To generate the proper inputs, DeepImageJ uses pre- and post-processing routines
 In the following lines, we detail the steps to build a DeepImageJ bundled model of a trained Mask R-CNN.
 - Drag and drop the folder containing the trained model. 
 - Click on the checkbox that asks if the model corresponds to a pyramidal pooling model
+
+  ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-1.png)
+
 - You will see a list of all the inputs and outputs defined in the [Mask R-CNN Keras model](https://github.com/matterport/Mask_RCNN).
 - **Inputs**
   - Input_image: the image tensor that is processed. For the moment DeepImageJ only supports 2D images for these kind of networks.
@@ -29,6 +32,9 @@ In the following lines, we detail the steps to build a DeepImageJ bundled model 
   - Rpn_box: matrix used during training. It is optimized during training but it is not necessary during inference.
 
 This is how the correct specification of inputs and outputs for the Mask R-CNN Keras model would look like:
+
+  ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-2.png)
+  ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-3.png)
 
 - In the next step the interfaces asks for the specifications about the size of the inputs and outputs that will be used during the execution of the model. In this case, those are fixed, so there is nothing to type or include. 
 - Drag&drop the Javascript/ImageJ-macros needed for the pre- and post-processing. Check out [our GitHub repository](https://github.com/deepimagej/deepimagej-java-processing) for the scripts needed in this case.
