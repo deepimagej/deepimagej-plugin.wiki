@@ -4,7 +4,8 @@
 + [Technical requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-DeepImageJ)
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
 + [Model repository](https://deepimagej.github.io/deepimagej/models.html)
-+ [Build a bundled model]()
++ Build a bundled model
+  * [MaskRCNN](https://github.com/deepimagej/deepimagej-plugin/wiki/Region-proposal-and-pyramidal-feature-pooling-networks)
 + [Tutorials](https://deepimagej.github.io/deepimagej/tutorials.html)
 + [How to contribute and code of conduct](https://deepimagej.github.io/deepimagej/contribute.html)
 
