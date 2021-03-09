@@ -19,7 +19,7 @@ Then  The plugin will then be installed automatically together with its java dep
    - Otherwise, in the `jars` folder inside ImageJ/Fiji. 
 - Otherwise, you can directly copy&paste all the dependencies in the locations specified above.
 
-The last step might produce some version conflicts with existing libraries in your local installation. Thus being careful is advised. If there are already other versions of the dependencies inside the `jars` folder, some conflicts might appear when Imaje2/Fiji is started, and the plugin might not function correctly.
+The last step might produce some version conflicts with existing libraries in your local installation. Thus being careful is advised. If there are already other versions of the dependencies inside the `jars` folder, some conflicts might appear when ImageJ2/Fiji is started, and the plugin might not function correctly.
 
 # Dependencies of DeepImageJ
 
