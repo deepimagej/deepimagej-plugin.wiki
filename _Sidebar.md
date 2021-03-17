@@ -20,7 +20,7 @@
 + [Tutorials](https://deepimagej.github.io/deepimagej/tutorials.html)
 + [How to contribute and code of conduct](https://deepimagej.github.io/deepimagej/contribute.html)
 
-**Technical details about DeepImageJ and information for ImageJ developers:**
+**Information for model developers:**
 + [PyTorch models](https://github.com/deepimagej/deepimagej-plugin/wiki/PyTorch-models)
 + TensorFlow models
 + [Java pre/post-processing scripts](https://github.com/deepimagej/deepimagej-plugin/wiki/js_processing)
