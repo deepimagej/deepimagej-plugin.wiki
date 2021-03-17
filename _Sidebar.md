@@ -11,6 +11,14 @@
 
 **Technical details about DeepImageJ and information for ImageJ developers:**
 + [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
+  * [Requirements](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#requirements-for-the-connection-with-a-gpu)
+    * [PyTorch](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#gpu-connection-for-pytorch-models)
+    * [TensorFlow](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#gpu-connection-for-tensorflow-models)
+  * [CUDA installation](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#cuda-installation)
+    * [Windows](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#windows)
+    * [Linux/Unix](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#linuxunix)
+  * [GPU usage control](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#deepimagej-gpu-management-experimental)
+    * [Limitations](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#limitations)
 + [PyTorch models](https://github.com/deepimagej/deepimagej-plugin/wiki/PyTorch-models)
 + TensorFlow models
 + [Java pre/post-processing scripts](https://github.com/deepimagej/deepimagej-plugin/wiki/js_processing)
