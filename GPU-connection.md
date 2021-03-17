@@ -3,6 +3,22 @@ The Java libraries used by DeepImageJ can connect with an installed GPU using [C
 
 The version is determined by the Java libraries used to load the models: Deep Java Library (PyTorch) and TensorFlow Java API. 
 
+| Operating system | Supports TensorFlow | Supports PyTorch | Supports GPU connection | GPU computing capability | 
+| --- | --- | --- | --- | --- |
+| Windows | Yes | Yes | Yes | 3.5 |
+| Linux | Yes | Yes | Yes | 6 |
+| iOS (Mac) | Yes | Yes | No* |  |
+
+*The TensorFlow java library for GPU is not supported in iOS (Mac) operating systems.
+
+| Deep Learning library | CUDA version | CuDNN version |
+| --- | --- | --- |
+| TensorFlow 1.15 (GPU) | 10.0 | >= 7.4.1 |
+| TensorFlow 1.12 (GPU) | 9.0 | >= 7.2 |
+| PyTorch until 1.7 | 10.2 | >= 7.6.4 |
+
+Further information about CuDNN version compatibility according to the NVIDIA hardware and CUDA versions: https://docs.nvidia.com/deeplearning/cudnn/support-matrix/index.html#abstract
+
 ## GPU connection for PyTorch models.
 - CUDA version 10.2. 
 
