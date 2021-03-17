@@ -1,4 +1,4 @@
-# PyTorch models in DeepImageJ
+# PyTorch models in deepImageJ
 
 DeepImageJ can load Pytorch models making use of a third-party library called [Deep Java Library (DJL)](https://docs.djl.ai/index.html), developed by the Amazon Web Services Team. Find [detailed documentation of Pytorch DJL](https://docs.djl.ai/pytorch/index.html). Internally, DJL is slightly different than the Tensorflow Java library, even though they both call the C++ code of either Pytorch or Tensorflow through a Java jni .jar executable. Tensorflow Java works with tensors and DJL works with NDArrays, which try to mimic the Python Numpy arrays and overcome the difficulty of handling Java arrays.
 
