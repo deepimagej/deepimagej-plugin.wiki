@@ -23,5 +23,5 @@
 **Information for model developers:**
 + [PyTorch models](https://github.com/deepimagej/deepimagej-plugin/wiki/PyTorch-models)
 + TensorFlow models
-+ [Java pre/post-processing scripts](https://github.com/deepimagej/deepimagej-plugin/wiki/js_processing)
++ [Java pre/post-processing scripts](https://github.com/deepimagej/deepimagej-plugin/wiki/Java-processing)
 
