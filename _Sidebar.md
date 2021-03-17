@@ -3,7 +3,7 @@
 + [Frontpage](https://deepimagej.github.io/deepimagej/index.html)
 + [Technical requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-DeepImageJ)
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
-  + [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
+  * [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
     * [Requirements](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#requirements-for-the-connection-with-a-gpu)
       * [PyTorch](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#gpu-connection-for-pytorch-models)
       * [TensorFlow](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#gpu-connection-for-tensorflow-models)
