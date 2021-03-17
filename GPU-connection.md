@@ -1,4 +1,4 @@
-# GPU configuration for DeepImageJ
+# Requirements for the connection with a GPU
 The Java libraries used by DeepImageJ can connect with an installed GPU using [CUDA]. Therefore, the connection can be made as long as the required version of CUDA and CUDnn drivers is installed. 
 
 The version is determined by the Java libraries used to load the models: Deep Java Library (PyTorch) and TensorFlow Java API. 
