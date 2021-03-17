@@ -3,6 +3,16 @@
 + [Frontpage](https://deepimagej.github.io/deepimagej/index.html)
 + [Technical requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-DeepImageJ)
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
+  + [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
+    * [Requirements](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#requirements-for-the-connection-with-a-gpu)
+      * [PyTorch](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#gpu-connection-for-pytorch-models)
+      * [TensorFlow](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#gpu-connection-for-tensorflow-models)
+    * [CUDA installation](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#cuda-installation)
+      * [Windows](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#windows)
+      * [Linux/Unix](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#linuxunix)
+    * [GPU usage control](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#deepimagej-gpu-management-experimental)
+      * [Limitations](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#limitations)
+
 + [Model repository](https://deepimagej.github.io/deepimagej/models.html)
 + Build a bundled model
   * [MaskRCNN](https://github.com/deepimagej/deepimagej-plugin/wiki/Region-proposal-and-pyramidal-feature-pooling-networks)
@@ -10,15 +20,6 @@
 + [How to contribute and code of conduct](https://deepimagej.github.io/deepimagej/contribute.html)
 
 **Technical details about DeepImageJ and information for ImageJ developers:**
-+ [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
-  * [Requirements](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#requirements-for-the-connection-with-a-gpu)
-    * [PyTorch](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#gpu-connection-for-pytorch-models)
-    * [TensorFlow](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#gpu-connection-for-tensorflow-models)
-  * [CUDA installation](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#cuda-installation)
-    * [Windows](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#windows)
-    * [Linux/Unix](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#linuxunix)
-  * [GPU usage control](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#deepimagej-gpu-management-experimental)
-    * [Limitations](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#limitations)
 + [PyTorch models](https://github.com/deepimagej/deepimagej-plugin/wiki/PyTorch-models)
 + TensorFlow models
 + [Java pre/post-processing scripts](https://github.com/deepimagej/deepimagej-plugin/wiki/js_processing)
