@@ -6,7 +6,7 @@ DeepImageJ loads Java external programs in a similar way to what ImageJ does wit
 
 * Create a new Java project. You can create a standard Java program or use build tools such as Gradle or Maven.
 
-* Add the `DeepImageJ-2.1.0.jar`([here](https://github.com/deepimagej/deepimagej-plugin/releases/download/2.1.4-SNAPSHOT/DeepImageJ_-2.1.4-SNAPSHOT.jar)) and `ij.jar` ([here](https://imagej.nih.gov/ij/download.html)) dependencies using the most suitable version for your scripts. You will need to use methods and objects from those executables. Note that the accessibility to Java code is a new feature in the DeepImageJ 2.1 release, i.e. previous versions of DeepImageJ will not work with this. In the caption below, those jars are added to the path, as it is a simple Java project:
+* Add the `DeepImageJ-2.1.0.jar`([here](https://github.com/deepimagej/deepimagej-plugin/releases/download/2.1.4-SNAPSHOT/DeepImageJ_-2.1.4-SNAPSHOT.jar)) and `ij.jar` ([here](https://github.com/imagej/imagej1)) dependencies using the most suitable version for your scripts. You will need to use methods and objects from those executables. Note that the accessibility to Java code is a new feature in the DeepImageJ 2.1 release, i.e. previous versions of DeepImageJ will not work with this. In the caption below, those jars are added to the path, as it is a simple Java project:
 
   ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/java-1.png)
 
