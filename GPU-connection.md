@@ -174,7 +174,7 @@ With these steps, you can install as many CUDA versions as needed.
 
 # DeepImageJ GPU management (experimental)
 
-Neither Tensoflow Java nor Pytorch from the Deep Java Library provides a way to know if the model is being used by a GPU. The most common way used to know if your program is being used by the GPU is calling the command
+Tensoflow Java does not provide a way to know if the model is being used by a GPU. The most common way used to know if your program is being used by the GPU is calling the command
 ```
 nvidia-smi
 ``` 
@@ -185,6 +185,8 @@ It performs several checks for the GPU usage:
 - Check if there are environment variables in the system that corresponds to a CUDA installation.
 - Check that the CUDA version found is compatible with the Tensorflow or Pytorch version being used.
 - Call internally the command `nvidia-smi` immediately before and after loading the model. A new process should appear in the console output if the plugin is using the GPU. The console output should also inform that the new process corresponds to an instance of ImageJ.
+
+On the other hand, for DJL Pytorch it is possible to know whether the model is loaded on the GPU or not, thus the information given by the plugin on this issue will be more reliable.
 
 ## Limitations
 - Due to a [known bug](https://github.com/tensorflow/tensorflow/issues/37289 and https://github.com/tensorflow/tensorflow/issues/19731), Tensorflow does not free the GPU memory when a model is closed, but when the whole process is terminated. The process will not disappear from the GPU until ImageJ1/ImageJ2/Fiji is closed. In order to avoid possible fails derived from this fact, DeepImageJ also checks how many ImageJ processes are open. Thus if `nvidia-smi` shows that the GPU is being used by a process related to ImageJ before and after loading the model (the `nvidia-smi` output does not change), but there is only one ImageJ1/ImageJ2/Fiji process running on the computer, the plugin will understand that it is indeed using the GPU.
