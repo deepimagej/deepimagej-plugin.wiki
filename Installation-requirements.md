@@ -54,3 +54,28 @@ All the available versions can be found at
 - [https://mvnrepository.com/artifact/org.tensorflow/libtensorflow_jni](https://mvnrepository.com/artifact/org.tensorflow/libtensorflow_jni) - Or [https://mvnrepository.com/artifact/org.tensorflow/libtensorflow_jni_gpu](https://mvnrepository.com/artifact/org.tensorflow/libtensorflow_jni_gpu) for GPU support.
 
 **Note that for the moment DeepImageJ only supports Tensorflow until version `1.15.0`.**
+
+
+## Update TensorFlow version manually (ImageJ/Fiji)
+
+DeepImageJ uses the [Deep Java Library](https://docs.djl.ai/) (DJL) to allow deploying Pytorch models in Java. DJL supports Pytorch versions from 1.4 to 1.8. Unfortunately, in order to switch Pytorch versions, DJL executables need to be changed. At the moment DeepImageJ comes by default with Pytorch 1.6.
+
+To change the Pytorch version, three .jar files need to be replaced:
+* pytorch-native-auto-x.y.z.jar
+* pytorch-engine-X.Y.Z.jar
+* api-X.Y.Z.jar
+
+where x.y.z refers to the Pytorch version and X.Y.Z refers to the DJL version.
+
+Below the table of compatibilities between versions can be found:
+
+| Pytorch version | Pytorch engine version | DJL API version | 
+| --- | --- | --- |
+| pytorch-native-auto-1.4.0.jar | pytorch-engine-0.4.0.jar| api-0.4.0.jar|
+| pytorch-native-auto-1.4.0.jar | pytorch-engine-0.5.0.jar| api-0.5.0.jar|
+| pytorch-native-auto-1.5.0.jar | pytorch-engine-0.6.0.jar| api-0.6.0.jar|
+| pytorch-native-auto-1.6.0.jar | pytorch-engine-0.7.0.jar| api-0.7.0.jar|
+| pytorch-native-auto-1.6.0.jar | pytorch-engine-0.8.0.jar| api-0.8.0.jar|
+| pytorch-native-auto-1.7.0.jar | pytorch-engine-0.9.0.jar| api-0.9.0.jar|
+| pytorch-native-auto-1.7.1.jar | pytorch-engine-0.11.0.jar| api-0.11.0.jar|
+| pytorch-native-auto-1.8.0.jar | pytorch-engine-0.11.0.jar| api-0.11.0.jar|
