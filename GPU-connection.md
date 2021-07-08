@@ -11,18 +11,24 @@ The version is determined by the Java libraries used to load the models: Deep Ja
 
 *The TensorFlow java library for GPU is not supported in iOS (Mac) operating systems.
 
-| Deep Learning library | CUDA version | CuDNN version |
-| --- | --- | --- |
-| TensorFlow 1.15 (GPU) | 10.0 | >= 7.4.1 |
-| TensorFlow 1.12 (GPU) | 9.0 | >= 7.2 |
-| PyTorch until 1.7 | 10.2 | >= 7.6.4 |
+| Deep Learning library | CUDA versions |
+| --- | --- |
+| TensorFlow 1.15 (GPU) | 10.0 |
+| TensorFlow 1.14 (GPU) | 10.0 |
+| TensorFlow 1.13.1 (GPU) | 10.0 |
+| TensorFlow 1.12 (GPU) | 9.0 |
+| PyTorch until 1.8.1 | 10.2 / 11.1 |
+| PyTorch until 1.7.1 | 10.1 / 10.2 / 11.0 |
+| PyTorch until 1.7.0 | 10.1 / 10.2 / 11.0 |
+| PyTorch until 1.6.0 | 10.1 / 10.2 |
+| PyTorch until 1.5.0 | 9.2 / 10.1 / 10.2 |
+| PyTorch until 1.4.0 | 9.2 / 10.1 |
 
-Further information about CuDNN version compatibility according to the NVIDIA hardware and CUDA versions: https://docs.nvidia.com/deeplearning/cudnn/support-matrix/index.html#abstract
+After selecting the CUDA version, a compatible CuDNN with CUDA has to be installed too. Further information about CuDNN version compatibility according to the NVIDIA hardware and CUDA versions: https://docs.nvidia.com/deeplearning/cudnn/support-matrix/index.html#abstract
 
 ## GPU connection for PyTorch models.
-- CUDA version 10.2. 
 
-Having other CUDA versions installed might be a source of conflict. In Windows, if any version other than CUDA 10.2 is installed, the plugin will fail to load the model. [This is a known bug](https://github.com/awslabs/djl/discussions/126). 
+Having other CUDA versions installed might be a source of conflict. In Windows, if a non-compatible version is installed, the plugin will fail to load the model. [This is a known bug](https://github.com/awslabs/djl/discussions/126). 
 
 If you experience this error and DeepImageJ can not execute the PyTorch model:
 - Remove `CUDA_PATH` (if exists) from your system environment variables.
