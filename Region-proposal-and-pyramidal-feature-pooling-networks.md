@@ -48,20 +48,20 @@ This is how the correct specification of inputs and outputs for the Mask R-CNN K
 
   ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-6.png)
 
-- The following step asks for the pre-processing files. The DeepImageJ team implemented the pre- and post-processing routines for the [Mask R-CNN in Java][mrcnn_DIJ] mimicking the [Mask R-CNN in Keras implemented in this Github repository][keras]. We also provide the .jar executable file in any of the ready-to-use Mask R-CNN models ([Mask R-CNN for RGB street images][objects] or Usiigaci-Mask R-CNN][usiigaci]).
-The Java pre-processing (either the one provided by DeepImageJ or any other) has to be provided in the pre-rpocessing step. A Macro pre-processing file can also be specified. Regard that if there are two files, the one on top is excuted first.
+- The following step asks for the pre-processing files. The DeepImageJ team implemented the pre- and post-processing routines for the [Mask R-CNN in Java][mrcnn_DIJ] mimicking the [Mask R-CNN in Keras implemented in this Github repository][keras]. We also provide the .jar executable file in any of the ready-to-use Mask R-CNN models ([Mask R-CNN for RGB street images][objects] or [Usiigaci-Mask R-CNN][usiigaci]).
+The Java pre-processing (either the one provided by DeepImageJ or any other) has to be provided in the pre-processing step. A Macro pre-processing file can also be specified. Regard that if there are two files, the one on top is excuted first.
 
   ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-7.png)
 
-- After clicking on *Next*, a dialog box will appear asking for external files needed for the Java processing. In the case of DeepIamgeJ's Mask R-CNN, a configuration file must be provided. [Here][config] is an example of the config file needed. Using it with a different Mask R-CNN is just an issue of changing the corresponding parameters according to the model training.
+- After clicking on *Next*, a dialog box will appear asking for external files needed for the Java processing. In the case of DeepImageJ's Mask R-CNN, a configuration file must be provided. [Here][config] is an example of the config file needed. Using it with a different Mask R-CNN is just an issue of changing the corresponding parameters according to the model training.
 
   ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-8.png)
 
- - The post-processing step is very similar to the previous one. The post-processing Java executable should be provided, along with a Macro post-processing file (if there is any). Regard that DeepImageJ's Mask R-CNN .jar file contains both the pre- and post-procesing, so the same file should be added again, now in the post-processing step.
+- The post-processing step is very similar to the previous one. The post-processing Java executable should be provided, along with a Macro post-processing file (if there is any). Regard that DeepImageJ's Mask R-CNN .jar file contains both the pre- and post-procesing, so the same file should be added again, now in the post-processing step.
 
   ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-9.png)
 
- - Then, after clicking on *Next*, a dialog box will appear asking for external files or Java executables. Analogously to the pre-processing step, the configuration file with the correct parameters has to be provided. Again, for the DeepImageJ Mask R-CNN, the config file is the same for both pre- and post-processing, so it should be added for a second time here.
+- Then, after clicking on *Next*, a dialog box will appear asking for external files or Java executables. Analogously to the pre-processing step, the configuration file with the correct parameters has to be provided. Again, for the DeepImageJ Mask R-CNN, the config file is the same for both pre- and post-processing, so it should be added for a second time here.
 
   ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-10.png)
 
@@ -71,9 +71,9 @@ The Java pre-processing (either the one provided by DeepImageJ or any other) has
 
 ## Build a DeepImageJ bundled model of the Mask R-CNN
 
-The team of DeepImageJ implemented in Java the pre- and post-processing routines for the Mask R-CNN in a general way, so they could be re-used without coding by model developers. Model developers only need to worry about adapting the [configuration file][config] with the parameters used in their training.
+The team of DeepImageJ implemented in Java the pre- and post-processing routines for the Mask R-CNN in a general way, so they could be re-used by model developers without coding. Model developers only need to worry about adapting the [configuration file][config] with the parameters used in their training.
 
-The pre- and post-processing where translated to Java from Python using [Matterpot's Mask R-CNN][keras] as a reference, using the same parameters as in their [configuration file][keras_config]. Thus, if the pre- and post-processing of your Mask R-CNN differ greatly from [Matterpot's Mask R-CNN][keras], it might not be directly compatible with DeepImage's Mask R-CNN. However, a glance at the [code][mrcnn_DIJ] might help adjusting the processing to your model.
+The pre- and post-processing where translated to Java from Python using [Matterpot's Mask R-CNN][keras] as a reference, with the same parameters as in their [configuration file][keras_config]. Thus, if the pre- and post-processing of your Mask R-CNN differ greatly from [Matterpot's Mask R-CNN][keras], it might not be directly compatible with DeepImage's Mask R-CNN. However, a glance at the [code][mrcnn_DIJ] might help adjusting the processing to your model.
 
 In the case that the model is compatible, the only issue you should take care of is the configuration file. Our config file contains all the parameters needed to define the Mask R-CNN and adapting them to your model should be enough to run your model on DeepImageJ.
 Here is the example of the config files of two different Mask R-CNNs, [one detects cells][usiigaci] and can only identify between cell and background and the other [detects common life objects][objects] and can identify 81 different classes. Both models use the same Java processing and the only difference between models is the configuration file, as it is shown below:
