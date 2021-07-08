@@ -26,15 +26,21 @@ Thus, the ImagageJ .jar file should always be in the classpath, and if the proce
 
 * Here is an example of a pre-processing using external libraries and what should be specified in Build Bundled Model. Regard that we do not need to include either ImageJ or Tensorflow libraries (or any of the required libraries by DeepImageJ), despite being needed by the program. Those libraries should be already in the Fiji/ImageJ distribution in order to DeepImageJ to work.
 
+  ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/java-4.png)
+  ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/java-5.png)
+
 
 * DeepImageJ also supports the use of external files in the Java pre- or post-processing. Those files have to be specified in the dialog box that opens after the pre- and post-processing steps in the Build Bundled Model plugin. The files are then managed in the method `setConfigFiles` both at `deepimagej.processing.PreProcessingInterface` and `deepimagej.processing.PostProcessingInterface`. These files, unlike Java executables, will be copied into the model folder because they are necessary for the model execution.
 
 * In the figure below we can see a configuration file being provided for pre-processing.
 
+  ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/dij-maskrcnn-10.png)
 
 * The 'setConfigFiles' method is fed an array of paths to each of the auxiliary files provided. This array excludes .jar and .class files as they are considerered dependencies of the pre- or post-processing. Also, regard that two different files with the same name cannot be provided. The model will package both files in the model folder and one will overwrite the other. 
 
 * In the example below we can observe how the interface method 'setConfigFiles' retrieves the file of interest by its name and then proceeds to read it and parse it, setting the parameters as variables of the class that can be read by every method of the class.
+
+  ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/java-6.png)
 
 * Once the script is finished make an executable. It can be either a `.jar` or a `.class` file.
 
