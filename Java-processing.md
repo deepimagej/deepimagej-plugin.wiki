@@ -44,6 +44,6 @@ Thus, the ImagageJ .jar file should always be in the classpath, and if the proce
 
 * Once the script is finished make an executable. It can be either a `.jar` or a `.class` file.
 
-The DeepImageJ team provides an example of complete Java pre- and post-processing for the Mask R-CNN [here][https://github.com/deepimagej/deepimagej-java-processing/tree/main/Mask%20R-CNN]. The documentation on how to pack a model with a complex Java processing such as the Mask R-CNN is also [provided][https://github.com/deepimagej/deepimagej-plugin/wiki/Region-proposal-and-pyramidal-feature-pooling-networks].
+The DeepImageJ team provides an example of complete Java pre- and post-processing for the Mask R-CNN [here](https://github.com/deepimagej/deepimagej-java-processing/tree/main/Mask%20R-CNN). The documentation on how to pack a model with a complex Java processing such as the Mask R-CNN is also [provided](https://github.com/deepimagej/deepimagej-plugin/wiki/Region-proposal-and-pyramidal-feature-pooling-networks).
 
 * **Warning:** Debugging inside the DeepImageJ is not possible, so make sure the program works before using it directly within DeepImageJ.
