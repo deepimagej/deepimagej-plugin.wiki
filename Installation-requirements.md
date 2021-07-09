@@ -47,7 +47,7 @@ Pytorch is available for MacOs and Linux/Unix Operating Systems after the common
      ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/visual-studio.png)
 
 ## Update Tensorflow version
-The TensorFlow manager is available in Fiji or ImageJ2 distributions. It allows the automatic upgrade of TensorFlow versions. Please visit [this topic in the Scientific Community Image Forum](https://forum.image.sc/t/imagej-tensorflow-now-with-command-to-change-tensorflow-library-version-switch-to-gpu/31744) to see how to use it.
+The [ImageJ-TensorFlow](https://imagej.net/libs/tensorflow) manager is available in Fiji or ImageJ2 distributions. It allows the automatic upgrade of TensorFlow versions. See how to use the TensorFlow manager in Fiji [here](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#update-tensorflow-version-to-support-gpu-processing).
 
 The Tensorflow version can be manually updated as well:
 ### Update TensorFlow version manually (mandatory for ImageJ1)
