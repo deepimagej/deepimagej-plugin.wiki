@@ -5,8 +5,8 @@
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
   * [Dependencies](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#dependencies-of-deepimagej)
     * [PyTorch models in Windows](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#pytorch-dependencies-for-windows-os)
-    * [Update TensorFlow version](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#update-tensorflow-version)
-    * [Update PyTorch version](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#update-pytorch-version-manually)
+    * [Update TensorFlow version in ImageJ](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#update-tensorflow-version)
+    * [Update PyTorch version in ImageJ](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#update-pytorch-version-manually)
 
   * [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
     * [Requirements](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#requirements-for-the-connection-with-a-gpu)
