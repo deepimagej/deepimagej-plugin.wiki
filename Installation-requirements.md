@@ -46,7 +46,11 @@ Pytorch is available for MacOs and Linux/Unix Operating Systems after the common
 
      ![](https://github.com/deepimagej/deepimagej-plugin/raw/master/wiki/visual-studio.png)
 
-## Update TensorFlow version manually (mandatory for ImageJ1)
+## Update Tensorflow version
+The TensorFlow manager is available in Fiji or ImageJ2 distributions. It allows the automatic upgrade of TensorFlow versions. Please visit [this topic in the Scientific Community Image Forum](https://forum.image.sc/t/imagej-tensorflow-now-with-command-to-change-tensorflow-library-version-switch-to-gpu/31744) to see how to use it.
+
+The Tensorflow version can be manually updated as well:
+### Update TensorFlow version manually (mandatory for ImageJ1)
 
 In order to switch between Tensorflow versions in ImageJ, the `libtensorflow-1.15.0.jar` and `libtensorflow_jni-1.15.0.jar` (or `libtensorflow_jni_gpu-1.15.0.jar`) dependencies need to be replaced by the executable .jar file corresponding to the desired version.
 All the available versions can be found at 
@@ -56,9 +60,9 @@ All the available versions can be found at
 **Note that for the moment DeepImageJ only supports Tensorflow until version `1.15.0`.**
 
 
-## Update TensorFlow version manually (ImageJ/Fiji)
+## Update PyTorch version manually
 
-DeepImageJ uses the [Deep Java Library](https://docs.djl.ai/) (DJL) to allow deploying Pytorch models in Java. DJL supports Pytorch versions from 1.4 to 1.8. Unfortunately, in order to switch Pytorch versions, DJL executables need to be changed. At the moment DeepImageJ comes by default with Pytorch 1.6.
+There is no PyTorch manager in ImageJ yet, so PyTorch version updates need to be done manually. DeepImageJ uses the [Deep Java Library](https://docs.djl.ai/) (DJL) to allow deploying Pytorch models in Java. DJL supports Pytorch versions from 1.4 to 1.8. Unfortunately, in order to switch Pytorch versions, DJL executables need to be changed. At the moment DeepImageJ comes by default with Pytorch 1.6.
 
 To change the Pytorch version, three .jar files need to be replaced:
 * pytorch-native-auto-x.y.z.jar
