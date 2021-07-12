@@ -24,9 +24,9 @@ The last step might produce some version conflicts with existing libraries in yo
 # Dependencies of DeepImageJ
 
 The `.jar` executables included in the Dependencies folder and needed to run the plugin are:
-- api-0.7.0.jar
-- pytorch-native-auto-1.6.0.jar
-- pytorch-engine-0.7.0.jar
+- api-0.9.0.jar
+- pytorch-native-auto-1.7.0.jar
+- pytorch-engine-0.9.0.jar
 - imagej-tensorflow-1.1.6.jar
 - kotlin-stdlib-1.3.72.jar
 - libtensorflow-1.15.0.jar
@@ -62,7 +62,7 @@ All the available versions can be found at
 
 ## Update PyTorch version manually
 
-There is no PyTorch manager in ImageJ yet, so PyTorch version updates need to be done manually. DeepImageJ uses the [Deep Java Library](https://docs.djl.ai/) (DJL) to allow deploying Pytorch models in Java. DJL supports Pytorch versions from 1.4 to 1.8. Unfortunately, in order to switch Pytorch versions, DJL executables need to be changed. At the moment DeepImageJ comes by default with Pytorch 1.6.
+There is no PyTorch manager in ImageJ yet, so PyTorch version updates need to be done manually. DeepImageJ uses the [Deep Java Library](https://docs.djl.ai/) (DJL) to allow deploying Pytorch models in Java. DJL supports Pytorch versions from 1.4 to 1.8. Unfortunately, in order to switch Pytorch versions, DJL executables need to be changed. At the moment DeepImageJ comes by default with Pytorch 1.7.
 
 To change the Pytorch version, three .jar files need to be replaced:
 * pytorch-native-auto-x.y.z.jar
