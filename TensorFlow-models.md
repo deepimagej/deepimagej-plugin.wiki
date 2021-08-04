@@ -1,5 +1,5 @@
 # TensorFlow models in DeepImageJ
-
+## Export a TensorFlow (or Keras) model
 DeepImageJ can load TensorFlow models thanks to the TensorFlow Java API developed by the TensorFlow team:
 * TensorFlow Java: https://www.tensorflow.org/install/lang_java_legacy
 * GitHub repository for TensorFlow models >= 2.3.1: https://github.com/tensorflow/java
@@ -23,3 +23,47 @@ builder.add_meta_graph_and_variables(get_session(), [saved_model.tag_constants.S
 builder.save()
 ```
 Note that the TensorFlow Java API calls to the same con in C++ as the TensorFlow library in Python, so the performance of the models in deepImageJ is ensured.
+
+##Load a TensorFlow model in Python saved as `saved_model` bundled model
+
+The information you need to load a tensorflow model in Tensorflow 1.15 or earlier versions:
+- Path to the model that contains a `saved_model.pb` file and the `variables` folder.
+- Name of the input tensor.
+- Name of the output tensor.
+- Tag used to store the model (usually `tf.saved_model.tag_constants.SERVING`)
+
+```python
+import tensorflow as tf
+import numpy as np
+
+input_key = 'input' # name of the input restored from the model.yaml
+output_key = 'output' # name of the input restored from the model.yaml
+tag = tf.saved_model.tag_constants.SERVING # it's usually this one but otherwise it's given in config/deepimagej section in model.yaml.
+model_dir = "/content/tensorflow_saved_model_bundle" # path to the folder containing the model
+
+graph2 = tf.Graph()
+with graph2.as_default():
+    with tf.Session(graph=graph2) as sess:
+        # Restore saved values
+        print('\nRestoring...')
+        tf.saved_model.loader.load(
+            sess,
+            [tag],
+            model_dir
+        )
+
+        # Get model input and output tensor names in the graph
+        x_tensor_name = signature[signature_key].inputs[input_key].name
+        y_tensor_name = signature[signature_key].outputs[output_key].name
+        # Get restored model input and output
+        input_tensor = graph2.get_tensor_by_name(x_tensor_name) # name of the input tensor in the model.yaml
+        output_tensor = graph2.get_tensor_by_name(y_tensor_name) # name of the input tensor in the model.yaml
+
+        # Random input dataset
+        input_data = np.random.rand(1, 256, 256, 8, 1)
+        input_data[:,150:200, 150:200] = 1
+
+        # Run prediction
+        output_array = sess.run(output_tensor, {input_tensor:input_data}) # the output is already a numpy array.
+
+```
