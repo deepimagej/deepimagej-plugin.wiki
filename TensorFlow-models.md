@@ -38,32 +38,33 @@ import numpy as np
 
 input_key = 'input' # name of the input restored from the model.yaml
 output_key = 'output' # name of the input restored from the model.yaml
-tag = tf.saved_model.tag_constants.SERVING # it's usually this one but otherwise it's given in config/deepimagej section in model.yaml.
-model_dir = "/content/tensorflow_saved_model_bundle" # path to the folder containing the model
+export_path = "/content/tensorflow_saved_model_bundle" # path to the folder containing the model
 
-graph2 = tf.Graph()
-with graph2.as_default():
-    with tf.Session(graph=graph2) as sess:
-        # Restore saved values
-        print('\nRestoring...')
-        tf.saved_model.loader.load(
+tag = tf.saved_model.tag_constants.SERVING # it's usually this one but otherwise it's given in config/deepimagej field in model.yaml.
+signature_key = tf.saved_model.signature_constants.DEFAULT_SERVING_SIGNATURE_DEF_KEY # it's usually this one but otherwise it's given in config/deepimagej field in model.yaml.
+
+graph = tf.Graph()
+with graph.as_default():
+    with tf.Session() as sess:
+        # load the model
+        meta_graph_def = tf.saved_model.loader.load(
             sess,
             [tag],
-            model_dir
+            export_path,
         )
-
+        # Get the input-output dictionary
+        signature = meta_graph_def.signature_def
         # Get model input and output tensor names in the graph
         x_tensor_name = signature[signature_key].inputs[input_key].name
         y_tensor_name = signature[signature_key].outputs[output_key].name
         # Get restored model input and output
-        input_tensor = graph2.get_tensor_by_name(x_tensor_name) # name of the input tensor in the model.yaml
-        output_tensor = graph2.get_tensor_by_name(y_tensor_name) # name of the input tensor in the model.yaml
+        input_tensor = graph.get_tensor_by_name(x_tensor_name) # name of the input tensor in the model.yaml
+        output_tensor = graph.get_tensor_by_name(y_tensor_name) # name of the input tensor in the model.yaml
 
         # Random input dataset
         input_data = np.random.rand(1, 256, 256, 8, 1)
         input_data[:,150:200, 150:200] = 1
 
         # Run prediction
-        output_array = sess.run(output_tensor, {input_tensor:input_data}) # the output is already a numpy array.
-
+        output_array = sess.run(output_tensor, {input_tensor:input_data})
 ```
