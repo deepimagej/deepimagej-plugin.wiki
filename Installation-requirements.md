@@ -83,3 +83,10 @@ Below the table of compatibilities between versions can be found:
 | pytorch-native-auto-1.7.0.jar | pytorch-engine-0.9.0.jar| api-0.9.0.jar|
 | pytorch-native-auto-1.7.1.jar | pytorch-engine-0.11.0.jar| api-0.11.0.jar|
 | pytorch-native-auto-1.8.0.jar | pytorch-engine-0.11.0.jar| api-0.11.0.jar|
+| pytorch-native-auto-1.9.0.jar | pytorch-engine-0.13.0.jar| api-0.14.0.jar|
+| pytorch-native-auto-(1.8.1, 1.9.0, 1.9.1).jar | pytorch-engine-0.14.0.jar| api-0.14.1.jar|
+| pytorch-native-auto-(1.8.1, 1.9.1, 1.10.0).jar | pytorch-engine-0.15.0.jar| api-0.15.0.jar|
+| pytorch-native-auto-(1.8.1, 1.9.1, 1.10.0).jar | pytorch-engine-0.16.0.jar| api-0.16.0.jar|
+| pytorch-native-auto-(1.9.1, 1.10.0, 1.11.0).jar | pytorch-engine-0.17.0.jar| api-0.17.0.jar|
+| pytorch-native-auto-(1.9.1, 1.10.0, 1.11.0).jar | pytorch-engine-0.18.0.jar| api-0.18.0.jar|
+
