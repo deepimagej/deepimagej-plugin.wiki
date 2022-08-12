@@ -17,6 +17,9 @@ The version is determined by the Java libraries used to load the models: Deep Ja
 | TensorFlow 1.14 (GPU) | 10.0 |
 | TensorFlow 1.13.1 (GPU) | 10.0 |
 | TensorFlow 1.12 (GPU) | 9.0 |
+| PyTorch until 1.10.0 | 10.2 / 11.3 |
+| PyTorch until 1.9.1 | 10.2 / 11.1 |
+| PyTorch until 1.9.0 | 10.2 / 11.1 |
 | PyTorch until 1.8.1 | 10.2 / 11.1 |
 | PyTorch until 1.7.1 | 10.1 / 10.2 / 11.0 |
 | PyTorch until 1.7.0 | 10.1 / 10.2 / 11.0 |
