@@ -21,8 +21,8 @@ The DeepImageJ project is an open-source software (OSS) under the BSD 2-Clause L
 
 ## Technical requirements for DeepImageJ
 <img src="https://fiji.sc/site/logo.png" align="right" width="75"/>
-<img src="https://imagej.net/_images/a/a8/Imagej1-icon.png" align="right" width="75"/>
-<img src="https://imagej.net/skins/imagej-128.png" align="right" width="75"/>
+<img src="https://imagej.net/media/icons/imagej.png" align="right" width="75"/>
+<img src="https://imagej.net/media/icons/imagej2-shadow.png" align="right" width="75"/>
 
 - DeepImageJ is written in ImageJ1, so it can be used in either [ImageJ1](https://imagej.nih.gov/ij/), [ImageJ2](https://imagej.net/ImageJ2), or [Fiji](https://fiji.sc/).
 
