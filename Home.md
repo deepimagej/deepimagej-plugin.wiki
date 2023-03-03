@@ -17,7 +17,7 @@ The DeepImageJ project is an open-source software (OSS) under the BSD 2-Clause L
 - E. Gómez-de-Mariscal, C. García-López-de-Haro, W. Ouyang, L. Donati, E. Lundberg, M. Unser, A. Muñoz-Barrutia, D. Sage, DeepImageJ: A user-friendly environment to run deep learning models in ImageJ. Nat Methods 18, 1192–1195 (2021).
 [https://doi.org/10.1038/s41592-021-01262-9](https://doi.org/10.1038/s41592-021-01262-9)
 
-### Find all the information about the DeepImageJ project at [https://deepimagej.github.io/deepimagej](https://deepimagej.github.io/deepimagej)
+### Find all the information about the DeepImageJ project at [https://deepimagej.github.io](https://deepimagej.github.io)
 
 ## Technical requirements for DeepImageJ
 <img src="https://fiji.sc/site/logo.png" align="right" width="75"/>
