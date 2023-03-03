@@ -1,6 +1,6 @@
 **Main:**
 + [Home](https://github.com/deepimagej/deepimagej-plugin/wiki)
-+ [Frontpage](https://deepimagej.github.io/deepimagej/index.html)
++ [Frontpage](https://deepimagej.github.io/index.html)
 + [Technical requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-DeepImageJ)
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
   * [Dependencies](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#dependencies-of-deepimagej)
@@ -18,11 +18,11 @@
     * [GPU usage control](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#deepimagej-gpu-management-experimental)
       * [Limitations](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#limitations)
 
-+ [Model repository](https://deepimagej.github.io/deepimagej/models.html)
++ [Model repository](https://deepimagej.github.io/models.html)
 + Build a bundled model
   * [MaskRCNN](https://github.com/deepimagej/deepimagej-plugin/wiki/Region-proposal-and-pyramidal-feature-pooling-networks)
-+ [Tutorials](https://deepimagej.github.io/deepimagej/tutorials.html)
-+ [How to contribute and code of conduct](https://deepimagej.github.io/deepimagej/contribute.html)
++ [Tutorials](https://deepimagej.github.io/tutorials.html)
++ [How to contribute and code of conduct](https://deepimagej.github.io/contribute.html)
 
 **Information for model developers:**
 + [PyTorch models](https://github.com/deepimagej/deepimagej-plugin/wiki/PyTorch-models)
