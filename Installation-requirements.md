@@ -62,7 +62,7 @@ All the available versions can be found at
 
 ## Update PyTorch version manually
 
-There is no PyTorch manager in ImageJ yet, so PyTorch version updates need to be done manually. DeepImageJ uses the [Deep Java Library](https://docs.djl.ai/) (DJL) to allow deploying Pytorch models in Java. DJL supports Pytorch versions from 1.4 to 1.8. Unfortunately, in order to switch Pytorch versions, DJL executables need to be changed. At the moment DeepImageJ comes by default with Pytorch 1.7.
+There is no PyTorch manager in ImageJ yet, so PyTorch version updates need to be done manually. DeepImageJ uses the [Deep Java Library](https://docs.djl.ai/) (DJL) to allow deploying Pytorch models in Java. DJL supports Pytorch versions from 1.4 to 1.8. Unfortunately, in order to switch Pytorch versions, DJL executables need to be changed. They can be downloaded from [here](https://mvnrepository.com/artifact/ai.djl.pytorch). At the moment DeepImageJ comes by default with Pytorch 1.7.
 
 To change the Pytorch version, three .jar files need to be replaced:
 * pytorch-native-auto-x.y.z.jar
