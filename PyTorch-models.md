@@ -1,8 +1,10 @@
 # PyTorch models in deepImageJ
 
-DeepImageJ can load Pytorch models making use of a third-party library called [Deep Java Library (DJL)](https://docs.djl.ai/index.html), developed by the Amazon Web Services Team. Find [detailed documentation of Pytorch DJL](https://docs.djl.ai/pytorch/index.html). Internally, DJL is slightly different than the Tensorflow Java library, even though they both call the C++ code of either Pytorch or Tensorflow through a Java jni .jar executable. Tensorflow Java works with tensors and DJL works with NDArrays, which try to mimic the Python Numpy arrays and overcome the difficulty of handling Java arrays.
+The easiest way to get a deepImageJ-compatible PyTorch model is by using the [bioimage.io core library](https://github.com/bioimage-io/core-bioimage-io-python) from the [BioImage Model Zoo](https://bioimage.io/#/). Please, follow the [example notebook](https://github.com/bioimage-io/core-bioimage-io-python/blob/main/example/model_creation.ipynb) to see how to do it.
 
-As DJL makes use of the [Python C++ API](https://pytorch.org/cppdocs/), the **models have to be saved in TorchScript format**. The latter does not add complexity to coding in Python as [it only implies adding 2 extra lines of code](https://djl.ai/docs/pytorch/how_to_convert_your_model_to_torchscript.html):
+
+More technically, deepImageJ can load Pytorch models by making use of a third-party library called [Java Deep Learning Library (JDLL)](https://arxiv.org/abs/2306.04796). To load PyTorch models in JDLL, **the models need to be saved in TorchScript format** so the library can make use of the [Python C++ API](https://pytorch.org/cppdocs/). The latter does not add complexity to coding in Python as [it only implies adding 2 extra lines of code](https://djl.ai/docs/pytorch/how_to_convert_your_model_to_torchscript.html):
+
 ```python
 import torch
 import torchvision
@@ -23,10 +25,9 @@ traced_script_module = torch.jit.trace(model, example)
 traced_script_module.save("traced_resnet_model.pt")
 ```
 
+**The compatibility of deepImageJ with PyTorch versions is defined by the JDLL**.
 
-**DeepImageJ is installed using version 1.7 of DJL which supports Pytorch 1.7**. This Pytorch version should be backward compatible with previous versions of DJL. However, the Pytorch version can be changed manually replacing the corresponding executable .jar files in the `jars` folder. This process is similar to changing the Tensorflow Java library version manually.
-
-For the compatibility with Windows OS, [DJL requires the installation of Visual Studio 2019 redistributable](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#pytorch-dependencies-for-windows-os).
+For compatibility with Windows OS, [JDLL requires the installation of Visual Studio 2019 redistributable](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#pytorch-dependencies-for-windows-os).
 
 
 
