@@ -1,4 +1,4 @@
-<img src="https://github.com/deepimagej/deepimagej/raw/master/images/icon.png" align="right" width="250"/>
+<img src="https://github.com/deepimagej/deepimagej.github.io/raw/master/images/icon.png" align="right" width="250"/>
 
 # DeepImageJ: the ImageJ plugin to run deep-learning models
 
@@ -35,5 +35,5 @@ Operating systems (same requirements as for ImageJ/Fiji software).
 * Linux.
 
 ### The latest release of DeepImageJ
-- Find it at GitHub releases (https://github.com/deepimagej/deepimagej-plugin/releases).
+- Find it at GitHub releases (https://github.com/deepimagej.github.io/deepimagej-plugin/releases).
 
