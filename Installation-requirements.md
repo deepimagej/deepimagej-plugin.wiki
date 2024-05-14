@@ -24,19 +24,11 @@ The last step might produce some version conflicts with existing libraries in yo
 # Dependencies of DeepImageJ
 
 The `.jar` executables included in the Dependencies folder and needed to run the plugin are:
-- api-0.9.0.jar
-- pytorch-native-auto-1.7.0.jar
-- pytorch-engine-0.9.0.jar
-- imagej-tensorflow-1.1.6.jar
-- kotlin-stdlib-1.3.72.jar
-- libtensorflow-1.15.0.jar
-- libtensorflow_jni-1.15.0.jar (libtensorflow_jni_gpu-1.15.0.jar for GPU support)
-- npy-0.3.3.jar
-- proto-1.15.0.jar
-- protobuf-java-3.5.1.jar
-- snake-yaml-1.2.1.jar
+- dlmodel-runner
+- imglib2-6.2.0.jar
+- gson-2.10.1.jar
+- snakeyaml-1.33.jar
 
-Note that for ImageJ1 we do not need the `ImageJ-Tensorflow-1.6.0 jar` as it corresponds to the TensorFlow version manager that allows changing Tensorflow versions from ImageJ2/Fiji. This feature is available for the ImageJ2/Fiji distributions, but not for the ImageJ1.
 
 ## PyTorch dependencies for Windows OS
 Pytorch is available for MacOs and Linux/Unix Operating Systems after the common installation. However, to use PyTorch models in Windows OS it is necessary to install Visual Studio 2019 redistributable:
