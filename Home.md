@@ -26,7 +26,7 @@ The DeepImageJ project is an open-source software (OSS) under the BSD 2-Clause L
 
 - DeepImageJ is written in ImageJ1, so it can be used in either [ImageJ1](https://imagej.nih.gov/ij/), [ImageJ2](https://imagej.net/ImageJ2), or [Fiji](https://fiji.sc/).
 
-- For Fiji and ImageJ2 users, DeepImageJ makes use of the TensorFlow version manager developed by [Deborah Schmidt](https://github.com/frauzufall) and [Curtis Reuden](https://github.com/ctrueden). [Source code](https://github.com/imagej/imagej-tensorflow) and [further information&discussion at the Scientific Community Image Forum](https://forum.image.sc/t/imagej-tensorflow-now-with-command-to-change-tensorflow-library-version-switch-to-gpu/31744).
+
 
 ### System requirements
 Operating systems (same requirements as for ImageJ/Fiji software).
