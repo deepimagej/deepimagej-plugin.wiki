@@ -17,7 +17,7 @@ The DeepImageJ project is an open-source software (OSS) under the BSD 2-Clause L
 - E. Gómez-de-Mariscal, C. García-López-de-Haro, W. Ouyang, L. Donati, E. Lundberg, M. Unser, A. Muñoz-Barrutia, D. Sage, DeepImageJ: A user-friendly environment to run deep learning models in ImageJ. Nat Methods 18, 1192–1195 (2021).
 [https://doi.org/10.1038/s41592-021-01262-9](https://doi.org/10.1038/s41592-021-01262-9)
 
-## Technical requirements for DeepImageJ
+## Technical Requirements
 <img src="https://fiji.sc/site/logo.png" align="right" width="75"/>
 <img src="https://imagej.net/media/icons/imagej.png" align="right" width="75"/>
 <img src="https://imagej.net/media/icons/imagej2-shadow.png" align="right" width="75"/>
@@ -33,7 +33,7 @@ Operating systems (same requirements as for ImageJ/Fiji software).
 ### The latest release of DeepImageJ
 - Find it at GitHub releases (https://github.com/deepimagej.github.io/deepimagej-plugin/releases).
 
-## deepImageJ dependencies
+## Dependencies
 The `.jar` executables included in the Dependencies folder and needed to run the plugin are:
 - dlmodel-runner
 - imglib2-6.2.0.jar
