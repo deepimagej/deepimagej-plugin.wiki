@@ -1,5 +1,9 @@
 **Main:**
 + [Home](https://github.com/deepimagej/deepimagej-plugin/wiki)
+  * [Conditions of use](https://github.com/deepimagej/deepimagej-plugin/wiki#conditions-of-use)
+  * [References](https://github.com/deepimagej/deepimagej-plugin/wiki#references)
+  * [Technical Requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-deepimagej)
+  * [Dependencies](https://github.com/deepimagej/deepimagej-plugin/wiki#deepimagej-dependencies)
 + [Technical requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-DeepImageJ)
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
   * [Dependencies](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#dependencies-of-deepimagej)
