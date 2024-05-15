@@ -4,6 +4,7 @@
   * [References](https://github.com/deepimagej/deepimagej-plugin/wiki#references)
   * [Technical Requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-deepimagej)
   * [Dependencies](https://github.com/deepimagej/deepimagej-plugin/wiki#deepimagej-dependencies)
+
 **User Guide:**
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
 + [GPU-connection](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection)
