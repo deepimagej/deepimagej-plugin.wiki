@@ -1,6 +1,5 @@
 **Main:**
 + [Home](https://github.com/deepimagej/deepimagej-plugin/wiki)
-+ [Frontpage](https://deepimagej.github.io/index.html)
 + [Technical requirements](https://github.com/deepimagej/deepimagej-plugin/wiki#technical-requirements-for-DeepImageJ)
 + [Installation](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements)
   * [Dependencies](https://github.com/deepimagej/deepimagej-plugin/wiki/Installation-requirements#dependencies-of-deepimagej)
