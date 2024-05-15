@@ -12,4 +12,4 @@ Biomedical Imaging Group
 ### 
 ----
 ### Universidad Carlos III de Madrid
-Bioengineering and Aerospace Engineering Department
+Biomedical Sciences and Engineering Laboratory
