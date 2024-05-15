@@ -19,8 +19,6 @@
       * [Limitations](https://github.com/deepimagej/deepimagej-plugin/wiki/GPU-connection#limitations)
 
 + [Model repository](https://deepimagej.github.io/models.html)
-+ Build a bundled model
-  * [MaskRCNN](https://github.com/deepimagej/deepimagej-plugin/wiki/Region-proposal-and-pyramidal-feature-pooling-networks)
 + [Tutorials](https://deepimagej.github.io/tutorials.html)
 + [How to contribute and code of conduct](https://deepimagej.github.io/contribute.html)
 
