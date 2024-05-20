@@ -89,7 +89,64 @@ By following these steps, you will successfully fine-tune and apply Pix2Pix and 
 - **Dataset**: Developing Tribolium Castaneum Embryo from [Cell Tracking Challenge](http://celltrackingchallenge.net/3d-datasets/)
 - **Model**: [StarDist Model for Developing Tribolium Castaneum Embryo](https://zenodo.org/records/10406344)
 
-### Step by Step
+### Step by Step Guide
+
+#### Pre-Processing Dataset
+The dataset for this case study is downloaded from the Cell Tracking Challenge. It includes two different embryos. Embryo 01 is used for fine-tuning StarDist, and embryo 02 is reserved for the complete pipeline in Fiji.
+
+1. **Generate Ground Truth for Embryo 01**:
+   - Annotations for embryo 01 are sparse. To create a training dataset containing partially annotated slices, run the `Generate_GT.py` script to extract these 2D slices into a new directory.
+
+2. **Prepare Training and Testing Sets**:
+   - Use the `mount_stardist_dataset.py` script to separate the extracted slices of embryo 01 into `train/` and `test/` folders for fine-tuning in the notebook.
+
+3. **Pre-process Datasets**:
+   - **Noise reduction**:
+     - Apply a median filter with a radius of 7.0 pixels to all images from embryos 01 and 02 (not masks) in Fiji through `Process > Filters > Median`.
+   - **Reduce computational costs**:
+     - Downsample images in x and y dimensions to half their size for both embryos. Additionally, downsample the number of slices in the z-axis for embryo 02 by reducing it by half.
+
+After these steps, you will have two folders: one with embryo 01 ready for fine-tuning StarDist and another with embryo 02 ready for use and testing in Fiji.
+
+#### Fine-Tuning StarDist
+1. **Prepare the Dataset**:
+   - Ensure you have a folder containing `train/` and `test/` subfolders for embryo 01.
+
+2. **Fine-Tune StarDist**:
+   - Use the same ZeroCostDL4Mic notebook as in Case Study 1 for StarDist to fine-tune the model with the new data.
+   - Training parameters:
+     - **Epochs**: 50
+     - **Image Patches**: 40 paired patches of size 512×512 cropped from the original images (1871×965 pixels)
+     - **Batch Size**: 15
+     - **Loss Function**: MAE
+     - **Learning Rate**: 5e-05
+     - **Validation Data**: 10%
+     - **Number of Rays**: 32
+     - **Grid Parameter**: 2
+
+3. **Export the Model**:
+   - After successful training, export the model in the BioImage Model Zoo format.
+
+#### StarDist in DeepImageJ
+1. **Install the Model**:
+   - Open Fiji and navigate to `Plugins > DeepImageJ > DeepImageJ Install Model`.
+   - Select `From ZIP file` in the `Private Model` tab and add the path to your model zip file.
+
+2. **Run the Macro**:
+   - Use the provided macro [here](https://github.com/deepimagej/case-studies/blob/main/CS2_3D_Nuclei_Seg/StarDist_PostProcess_Macro_CS2.ijm) to apply StarDist and post-processing steps.
+   - Modify the paths for input and output folders as necessary.
+   - The macro runs StarDist on each slice of the 3D volume of one time point of embryo 02 and outputs a folder containing a mask per slice.
+
+#### Connected Components
+1. **Analyze the 3D Volume**:
+   - Use the Connected Components plugin from [MorphoLibJ](https://imagej.net/plugins/morpholibj) to analyze the 3D volume for each time point.
+   - Apply connected components analysis over the entire stack to obtain a comprehensive analysis of the embryo.
+
+2. **Next Steps**:
+   - Repeat the analysis for each time point of embryo 02 to create a 4D video, allowing you to analyze the movement and behavior of the embryo over time.
+
+By following these steps, you will fine-tune and apply the StarDist model using DeepImageJ and analyze the results using Connected Components in MorphoLibJ.
+
 
 ## Case Study 3: Segmentation of Arabidopsis Apical Stem Cells and Integration with the BioImage Model Zoo in deepImageJ
 ### Details
