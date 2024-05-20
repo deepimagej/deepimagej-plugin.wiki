@@ -155,3 +155,40 @@ By following these steps, you will fine-tune and apply the StarDist model using 
 - **Models**: [3D Unet Arabidopsis Apical Stem Cells](https://zenodo.org/records/7768142) with `emotional-cricket` ID for the [BioImage Model Zoo](bioimage.io)
 
 ### Step by Step
+
+#### Downloading the Dataset and Model
+
+This case study utilizes a model already available on the BioImage Model Zoo. Follow these steps:
+
+1. **Locate the Model**:
+   - Visit the [BioImage Model Zoo](https://bioimage.io/) and search for the model under the `emotional-cricket` nickname.
+
+2. **Download the Dataset**:
+   - The dataset can be downloaded from the repository indicated above. Focus on the specific 3D volume needed for this case study.
+   - Navigate to `PNAS > PNAS > plant 13 > processed_tiffs` within the downloaded volume and select the file named `84hrs_plant13_trim-acylYFP_improved.tif`.
+
+#### Inference in DeepImageJ
+
+1. **Install the Model**:
+   - Open Fiji and navigate to `Plugins > DeepImageJ > DeepImageJ Install Model`.
+   - Install the model by selecting the appropriate zip file from the BioImage Model Zoo.
+
+2. **Run the Model**:
+   - Open the 3D volume (`84hrs_plant13_trim-acylYFP_improved.tif`) in Fiji.
+   - Navigate to `Plugins > DeepImageJ > DeepImageJ Run`.
+   - Choose the installed model and run the inference to obtain a mask for the segmented root of the plant.
+
+#### Post-Processing in Fiji
+
+The post-processing pipeline includes two steps:
+
+1. **Gamma Correction**:
+   - Apply a gamma correction with a value of 0.80 to enhance membrane visibility and reduce blurriness.
+
+2. **Morphological Segmentation**:
+   - Use the Morphological Segmentation tool from MorphoLibJ for segmentation and visualization.
+   - Set the tolerance to 10 to effectively depict catchment and overlay basins on the segmented image.
+
+This precise application of Morphological Segmentation ensures clear and distinct visualization of each cell.
+
+By following these steps, you will be able to download and use the dataset and model from the BioImage Model Zoo, perform inference with DeepImageJ, and apply post-processing steps in Fiji.
