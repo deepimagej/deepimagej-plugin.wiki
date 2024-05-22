@@ -20,5 +20,4 @@
 **Model Developers Guide:**
 + [PyTorch models](https://github.com/deepimagej/deepimagej-plugin/wiki/PyTorch-models)
 + [TensorFlow models](https://github.com/deepimagej/deepimagej-plugin/wiki/TensorFlow-models#tensorflow-models-in-deepimagej)
-+ [Java pre/post-processing scripts](https://github.com/deepimagej/deepimagej-plugin/wiki/Java-processing#java-pre--and-post-processing)
 
