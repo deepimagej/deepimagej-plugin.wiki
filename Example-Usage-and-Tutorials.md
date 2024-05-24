@@ -1,8 +1,11 @@
 # 📚 Example Usage and Tutorials
+[Article Reference](https://doi.org/10.1101/2024.01.12.575015)
 
 ## Introduction
 
 The DeepImageJ case studies repository contains various examples demonstrating how to use DeepImageJ for different bioimage analysis tasks. These case studies illustrate the application of deep learning models for image-to-image translation, nuclei segmentation, and integration with the BioImage Model Zoo. Each example includes scripts, macros, and detailed instructions to replicate the workflows. More details can be found in [this article](https://dx.doi.org/https://doi.org/10.1101/2024.01.12.575015).
+
+<img src="https://github.com/deepimagej/deepimagej-plugin/blob/master/wiki/Panel.png" align="center" width="700"/>
 
 ## Case Study 1: Pipeline for Integrated Image-to-Image Translation and Nuclei Segmentation
 ### Details
