@@ -10,8 +10,8 @@ Biomedical Sciences and Engineering Laboratory
 ### 
 ----
 ### Ecole Polytechnique Fédérale de Lausanne
-Initiative [Imaging@EPFL](http://imaging.epfl.ch/)
+Initiative [Imaging@EPFL](http://imaging.epfl.ch/), Center for Imaging
 
-Center for Imaging
+
 
 
