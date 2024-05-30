@@ -3,7 +3,7 @@
 In Fiji or Image2:
 - In Fiji/ImageJ, click on `Help > Update...`.
 - Once the ImageJ Updater pops up, click on `Manage update sites > Add update site`.
-- There you can write the name ("DeepImageJ") and the URL given (https://sites.imagej.net/DeepImageJ/).
+- There you can write the name ("deepImageJ") and the URL given (https://sites.imagej.net/DeepImageJ/).
 - Click on `Close`.
 - Click on `Apply Changes`. 
 Then  The plugin will then be installed automatically together with its java dependencies
@@ -11,7 +11,7 @@ Then  The plugin will then be installed automatically together with its java dep
 
 ## Manual installation (mandatory when using ImageJ1)
 
-- Download the latest release of DeepImageJ at [GitHub releases](https://github.com/deepimagej/deepimagej-plugin/releases). The ZIP file (`DeepImageJ.zip`) contains all the necessary libraries (JAR files) and DeepImageJ_X.X.X.jar.
+- Download the latest release of deepImageJ at [GitHub releases](https://github.com/deepimagej/deepimagej-plugin/releases). The ZIP file (`deepImageJ.zip`) contains all the necessary libraries (JAR files) and deepImageJ_X.X.X.jar.
 - Unzip the ZIP file.
 - Copy the plugin executable `DeepImage_X.X.X.jar` in the `plugins` folder of ImageJ1 / Image2 / Fiji directory.
 - The folder `Dependencies` contains all the Java dependencies (.jar) needed. You can take all the dependencies and drag&drop them directly in ImageJ. Whenever it asks where to store them: 
