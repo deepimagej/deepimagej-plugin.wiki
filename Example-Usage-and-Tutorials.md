@@ -3,7 +3,7 @@
 
 ## Introduction
 
-The DeepImageJ case studies repository contains various examples demonstrating how to use DeepImageJ for different bioimage analysis tasks. These case studies illustrate the application of deep learning models for image-to-image translation, nuclei segmentation, and integration with the BioImage Model Zoo. Each example includes scripts, macros, and detailed instructions to replicate the workflows. More details can be found in [this article](https://dx.doi.org/https://doi.org/10.1101/2024.01.12.575015).
+The deepImageJ case studies repository contains various examples demonstrating how to use deepImageJ for different bioimage analysis tasks. These case studies illustrate the application of deep learning models for image-to-image translation, nuclei segmentation, and integration with the BioImage Model Zoo. Each example includes scripts, macros, and detailed instructions to replicate the workflows. More details can be found in [this article](https://dx.doi.org/https://doi.org/10.1101/2024.01.12.575015).
 
 <img src="https://github.com/deepimagej/deepimagej-plugin/blob/master/wiki/Panel.png" align="center" width="700"/>
 
@@ -49,19 +49,19 @@ To fine-tune the models for your specific data, follow these steps:
 4. **Export Models**:
    - Ensure both fine-tuned models are exported in the BioImage Model Zoo format. Pay careful attention to the exporting and packaging requirements, including metadata.
 
-#### Pix2Pix and StarDist with DeepImageJ
+#### Pix2Pix and StarDist with deepImageJ 
 
-Once the models are exported, follow these steps to install and use them in DeepImageJ:
+Once the models are exported, follow these steps to install and use them in deepImageJ:
 
-1. **Install Models in DeepImageJ**:
-   - Open Fiji and navigate to `Plugins > DeepImageJ > DeepImageJ Install Model`.
+1. **Install Models in deepImageJ**:
+   - Open Fiji and navigate to `Plugins > deepImageJ > deepImageJ Install Model`.
    - Move to the `Private Model` tab, select `From ZIP file`, and add the path to your model zip file one by one.
 
 2. **Run the Macro**:
    - Use the macro provided [here](https://github.com/deepimagej/case-studies/blob/main/CS1_I2I_Nuclei_Seg/Pix2Pix_and_StarDist_Macro_CS1.ijm).
    - Modify the paths for the input and output folders in the macro to match your directories.
    - The macro workflow includes:
-     1. Running the fine-tuned Pix2Pix model through DeepImageJ to perform image translation from actin to DAPI images.
+     1. Running the fine-tuned Pix2Pix model through deepImageJ to perform image translation from actin to DAPI images.
      2. Running the fine-tuned StarDist model on the synthetic DAPI images.
      3. Performing StarDist post-processing steps.
 
@@ -79,7 +79,7 @@ To conclude this use case, you can use TrackMate for tracking and data visualiza
    - Follow the default options and documentation in TrackMate to perform the tracking analysis.
    - Refer to the [TrackMate documentation](https://imagej.net/plugins/trackmate/) for detailed instructions.
 
-By following these steps, you will successfully fine-tune and apply Pix2Pix and StarDist models using DeepImageJ, and perform tracking analysis with TrackMate.
+By following these steps, you will successfully fine-tune and apply Pix2Pix and StarDist models using deepImageJ, and perform tracking analysis with TrackMate.
 
 ## Case Study 2: Comprehensive 3D Nuclei Segmentation with deepImageJ
 ### Details
@@ -130,9 +130,9 @@ After these steps, you will have two folders: one with embryo 01 ready for fine-
 3. **Export the Model**:
    - After successful training, export the model in the BioImage Model Zoo format.
 
-#### StarDist in DeepImageJ
+#### StarDist in deepImageJ
 1. **Install the Model**:
-   - Open Fiji and navigate to `Plugins > DeepImageJ > DeepImageJ Install Model`.
+   - Open Fiji and navigate to `Plugins > deepImageJ > deepImageJ Install Model`.
    - Select `From ZIP file` in the `Private Model` tab and add the path to your model zip file.
 
 2. **Run the Macro**:
@@ -148,10 +148,10 @@ After these steps, you will have two folders: one with embryo 01 ready for fine-
 2. **Next Steps**:
    - Repeat the analysis for each time point of embryo 02 to create a 4D video, allowing you to analyze the movement and behavior of the embryo over time.
 
-By following these steps, you will fine-tune and apply the StarDist model using DeepImageJ and analyze the results using Connected Components in MorphoLibJ.
+By following these steps, you will fine-tune and apply the StarDist model using deepImageJ and analyze the results using Connected Components in MorphoLibJ.
 
 
-## Case Study 3: Segmentation of Arabidopsis Apical Stem Cells and Integration with the BioImage Model Zoo in deepImageJ
+## Case Study 3: Segmentation of Arabidopsis Apical Stem Cells and Integration with the BioImage Model Zoo in deepImageJ 
 ### Details
 - **Description**: This case study involves the segmentation of Arabidopsis apical stem cells and demonstrates the integration with the BioImage Model Zoo using deepImageJ.
 - **Dataset**: [Research data supporting Cell size and growth regulation in the Arabidopsis thaliana apical stem cell niche](https://www.repository.cam.ac.uk/items/f7cdcf20-e8ca-4cf5-b7ab-90350a8d00b2)
@@ -170,15 +170,15 @@ This case study utilizes a model already available on the BioImage Model Zoo. Fo
    - The dataset can be downloaded from the repository indicated above. Focus on the specific 3D volume needed for this case study.
    - Navigate to `PNAS > PNAS > plant 13 > processed_tiffs` within the downloaded volume and select the file named `84hrs_plant13_trim-acylYFP_improved.tif`.
 
-#### Inference in DeepImageJ
+#### Inference in deepImageJ 
 
 1. **Install the Model**:
-   - Open Fiji and navigate to `Plugins > DeepImageJ > DeepImageJ Install Model`.
+   - Open Fiji and navigate to `Plugins > deepImageJ > deepImageJ Install Model`.
    - Install the model by selecting the appropriate zip file from the BioImage Model Zoo.
 
 2. **Run the Model**:
    - Open the 3D volume (`84hrs_plant13_trim-acylYFP_improved.tif`) in Fiji.
-   - Navigate to `Plugins > DeepImageJ > DeepImageJ Run`.
+   - Navigate to `Plugins > deepImageJ > deepImageJ Run`.
    - Choose the installed model and run the inference to obtain a mask for the segmented root of the plant.
 
 #### Post-Processing in Fiji
@@ -194,4 +194,4 @@ The post-processing pipeline includes two steps:
 
 This precise application of Morphological Segmentation ensures clear and distinct visualization of each cell.
 
-By following these steps, you will be able to download and use the dataset and model from the BioImage Model Zoo, perform inference with DeepImageJ, and apply post-processing steps in Fiji.
+By following these steps, you will be able to download and use the dataset and model from the BioImage Model Zoo, perform inference with deepImageJ , and apply post-processing steps in Fiji.
